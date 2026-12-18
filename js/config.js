@@ -10,12 +10,12 @@
 window.ATHAR_CONFIG = {
   appName: 'أثر Report Hub',
   accounts: [
-    { section: 'media', email: 'media@athar.local', hash: '886aa0a3496855b38818bb515654cf65d7bd50a31d76aa0028572693a48f735b' },
-    { section: 'logistics', email: 'logistics@athar.local', hash: 'a949282ba20458e0a3ef0995a3ab63d7ff46c133f224caf10ee64dee6e02351b' },
-    { section: 'executive', email: 'executive@athar.local', hash: '72ec9b84e7b6cb4ae4facbd40d7db199c36c6eaf4780e52e27deab1d8ec66a85' },
-    { section: 'finance', email: 'finance@athar.local', hash: '9cc1ab36f3e0a3540859e7476846bae8eaa58251fc9eae635237f1409a97e905' },
-    { section: 'tech', email: 'tech@athar.local', hash: '6dce091fbf655a5feb74d634c46900d128c90193738db5e10bdb372566f817eb' },
-    { section: 'hr', email: 'hr@athar.local', hash: 'eb55c7ddc56d93625605369da436db5826d50d8620e6024b65ba4af449987966' },
-    { section: 'coordinator', email: 'coordinator@athar.local', hash: 'adbf76eb498f81ec20cda321003768b1f2aca0e22d154ba6637ae1ca99dd1be2' },
+    { section: 'media', email: 'media@athar.local', hash: 'd5ba81699c977f055e765121459878da09dc55b963a0097687f24a564dcb4e9d' },
+    { section: 'logistics', email: 'logistics@athar.local', hash: '9c8f51920a8c2e04b1a50a27fd598454dfdee17973d152697067e88c0e3c6bc5' },
+    { section: 'executive', email: 'executive@athar.local', hash: '9e560c94baad700839899508d5007d49444d3bdddcd8b7b7eae771db8ee10c4a' },
+    { section: 'finance', email: 'finance@athar.local', hash: 'e5e5dff7f14a6ec6890741efc3faa3abcce84fdd604e410f9a15913715eb98f0' },
+    { section: 'tech', email: 'tech@athar.local', hash: 'e3c4288694bce8c7969a028518c9a2d5bf8c05bf7fb4053dc519d8d410c7f784' },
+    { section: 'hr', email: 'hr@athar.local', hash: '2b2f330bd0602db2631c96c74b6cfade00896682b437169fbacd6f8f22b5013e' },
+    { section: 'coordinator', email: 'coordinator@athar.local', hash: 'e26053b3ba3ea5e15bc0563dbbebacbf36fc568066a418dee9ce15942737f185' },
   ],
 };
